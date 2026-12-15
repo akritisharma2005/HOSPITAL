@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+Prescription_*.pdf
+*.db
+*.sqlite3
+.env
+venv/
